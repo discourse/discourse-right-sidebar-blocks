@@ -5,6 +5,14 @@
 # https://translate.discourse.org/
 
 sv:
+  top_contributors:
+    heading: "Främsta bidragsgivare"
+    view_all: "Visa alla"
+  popular_tags:
+    heading: "Populära taggar"
+    view_all: "Visa alla"
+  recent_replies:
+    heading: "Senaste svar"
   subcategory_list:
     heading: "Underkategorier"
   top_topics:
